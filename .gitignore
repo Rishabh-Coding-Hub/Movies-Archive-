@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.vercel/
+.grok/
+.node_modules.lock
+.DS_Store

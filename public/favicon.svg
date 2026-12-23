@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Movies Archive">
+  <rect width="32" height="32" rx="7" fill="#101010"/>
+  <circle cx="16" cy="16" r="9.25" fill="none" stroke="#D5AA55" stroke-width="1.75"/>
+  <circle cx="16" cy="16" r="2.15" fill="#D5AA55"/>
+  <circle cx="16" cy="9.85" r="1.2" fill="#D5AA55"/>
+  <circle cx="21.35" cy="19.05" r="1.2" fill="#D5AA55"/>
+  <circle cx="10.65" cy="19.05" r="1.2" fill="#D5AA55"/>
+</svg>
