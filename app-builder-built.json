@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Movies Archive — Every Film. Every Era. Every Story.",
+      "hasCanvas": false,
+      "bodyTextLen": 7347,
+      "bodyTextHash": "8037f644ce293d16503f0fe22eb35fa85ed0df60b3d60b2d36b477f40dc8e1f9",
+      "bodyTextPrefix": "Skip to content Movies Archive EVERY FILM. EVERY ERA. Home Disco",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Movies Archive — Every Film. Every Era. Every Story.",
+      "hasCanvas": false,
+      "bodyTextLen": 7278,
+      "bodyTextHash": "78ad33f21e84ab52bf3f11462e04a078323bd62b85fa327fe1f10a28e247f06d",
+      "bodyTextPrefix": "Skip to content Movies Archive SEARCH LISTS MENU MOVIES ARCHIVE ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
